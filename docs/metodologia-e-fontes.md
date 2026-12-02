@@ -4,7 +4,7 @@
 
 Esta página existe para que qualquer pessoa possa auditar o que está publicado: de onde veio cada número, o que conta como uma praça, como cada cadastro oficial vira este inventário e o que fazemos quando duas fontes discordam.
 
-> Publicado em 19 de novembro de 2026.
+> Publicado em 2 de dezembro de 2026.
 > Parte do repositório [Praças de pedágio do Brasil, pelo Sem Parar](../README.md). O significado de cada coluna das bases está no [dicionário de dados](../dados/README.md).
 
 ---
@@ -85,19 +85,19 @@ As quatro praças com data de inativação são: Concebra P4 ITUMBIARA, em 22/05
 
 ## Do cadastro da ARTESP às praças de São Paulo
 
-A ARTESP não publica uma lista de praças de pedágio. Elas estão no arquivo de recursos operacionais do cadastro de ativos, como componente "Pedágio", ao lado de radares, balanças e câmeras. Na versão de 30 de maio de 2025, são **239 registros**. Este é o caminho até as **156 praças estaduais** deste repositório:
+A ARTESP não publica uma lista de praças de pedágio. Elas estão no arquivo de recursos operacionais do cadastro de ativos, como componente "Pedágio", ao lado de radares, balanças e câmeras. Na versão de 30 de maio de 2025, são **239 registros**. Este é o caminho até as **153 praças estaduais** deste repositório:
 
 | Etapa | Registros | Sobram |
 |---|:---:|:---:|
 | Registros de pedágio no cadastro de ativos | | 239 |
 | Contratos encerrados, com as mesmas praças já registradas sob a concessionária nova (Tebe 3, ViaOeste 9) | 12 | 227 |
 | Pórticos ponto a ponto e de Free Flow registrados como pedágio | 15 | 212 |
-| Praças que já viraram pórtico depois da data do cadastro | 9 | 203 |
-| Registros por sentido, ramo ou pista reunidos numa praça | 47 | **156** |
+| Praças que já viraram pórtico depois da data do cadastro | 12 | 200 |
+| Registros por sentido, ramo ou pista reunidos numa praça | 47 | **153** |
 
-**Conferência com a operação de 2026.** O cadastro é de 30 de maio de 2025, e por isso cada uma das 156 praças foi conferida contra as passagens por praça publicadas pela ARTESP para 2026, de 1º de janeiro a 30 de setembro. Todas têm passagens registradas com cabine manual ou pista automática no período. As praças que só aparecem como pórtico nas passagens de 2026 saíram da contagem.
+**Conferência com a operação de 2026.** O cadastro é de 30 de maio de 2025, e por isso cada uma das 153 praças foi conferida contra as passagens por praça publicadas pela ARTESP para 2026, de 1º de janeiro a 30 de setembro. Todas têm passagens registradas com cabine manual ou pista automática no período. As praças que só aparecem como pórtico nas passagens de 2026 saíram da contagem.
 
-**Mudanças depois de 30 de setembro de 2026.** Pirangi e Monte Alto, da Ecovias Noroeste Paulista, viraram pórtico em 1º de novembro de 2026 e saíram. As nove praças da Renovias seguem na base sob a Rota Mogiana, que assumiu o trecho na mesma data.
+**Mudanças depois de 30 de setembro de 2026.** Pirangi e Monte Alto, da Ecovias Noroeste Paulista, viraram pórtico em 1º de novembro de 2026 e saíram. Em 1º de dezembro de 2026, saíram Colina, da mesma concessionária, e Riacho Grande e Piratininga, da Ecovias dos Imigrantes, com o início do Free Flow do Sistema Anchieta-Imigrantes. Os identificadores S041, S045 e S119 ficam reservados, e nenhuma outra praça muda de identificador. As nove praças da Renovias seguem na base sob a Rota Mogiana, que assumiu o trecho na mesma data.
 
 ---
 
@@ -120,7 +120,8 @@ Divergência registrada é sinal de qualidade, não de erro escondido. Estas sã
 | Florínea, Entrevias, SP-333 | Município em branco | `n/d`, sem inferência pelo nome da praça |
 | Paulínia B, Rota das Bandeiras, e Anchieta, SPMar | Sentido "Central" no cadastro | Um sentido só, como registram as passagens de 2026 e a tabela de tarifas da ARTESP |
 | Nome da praça e município | A praça leva um nome e o cadastro registra outro município, como Rio Claro (Via Colinas) em Piracicaba e Mococa (Rota Mogiana) em Casa Branca | Prevalece o município do cadastro, e o nome da praça fica como a concessionária o registra |
-| Colina, Ecovias Noroeste Paulista, SP-326 | Praça ativa | Praça ativa, com o Free Flow anunciado para 01/12/2026 registrado na observação |
+| Colina, Ecovias Noroeste Paulista, SP-326 | Praça ativa | Fora da contagem: o pórtico do km 407,479 cobra desde 01/12/2026, no lugar da praça |
+| Riacho Grande e Piratininga, Ecovias dos Imigrantes, SP-150 e SP-160 | Praças ativas | Fora da contagem: os pórticos de Free Flow da serra cobram desde 01/12/2026 |
 
 ---
 
@@ -165,7 +166,7 @@ Tudo que muda fica registrado no [CHANGELOG](../CHANGELOG.md).
 
 O conteúdo e as bases estão sob [CC BY 4.0](../LICENSE): o reuso é livre, inclusive comercial, desde que citada a fonte.
 
-> Sem Parar. *Praças de pedágio do Brasil: base aberta das praças com cabine nas rodovias concedidas.* Versão 0.2.1. Consultado em [data]. Disponível em: https://github.com/Sem-Parar/SEM-PARAR-PEDAGIOS
+> Sem Parar. *Praças de pedágio do Brasil: base aberta das praças com cabine nas rodovias concedidas.* Versão 0.2.2. Consultado em [data]. Disponível em: https://github.com/Sem-Parar/SEM-PARAR-PEDAGIOS
 
 ---
 
@@ -189,7 +190,7 @@ Se preferir, a contratação também pode ser feita pelo SuperApp Sem Parar.
 
 <br>
 
-<sub>Repositório oficial mantido pelo <strong>Sem Parar</strong>. Conteúdo e dados sob <a href="../LICENSE">CC BY 4.0</a>. Última revisão dos dados em 19 de novembro de 2026.</sub>
+<sub>Repositório oficial mantido pelo <strong>Sem Parar</strong>. Conteúdo e dados sob <a href="../LICENSE">CC BY 4.0</a>. Última revisão dos dados em 2 de dezembro de 2026.</sub>
 
 <sub><strong>Você com mais tempo para o que importa.</strong> #TudoProSeuCarro</sub>
 
