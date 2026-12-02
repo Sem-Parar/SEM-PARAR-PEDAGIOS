@@ -8,7 +8,7 @@
 
 <p>
 <img src="https://img.shields.io/badge/mantido%20pelo-Sem%20Parar-D60B52?style=flat-square" alt="Mantido pelo Sem Parar">
-<img src="https://img.shields.io/badge/pra%C3%A7as%20com%20cabine-318-D60B52?style=flat-square" alt="Praças de pedágio com cabine no inventário">
+<img src="https://img.shields.io/badge/pra%C3%A7as%20com%20cabine-315-D60B52?style=flat-square" alt="Praças de pedágio com cabine no inventário">
 <img src="https://img.shields.io/badge/concess%C3%B5es-49-525251?style=flat-square" alt="Concessões com praça de pedágio">
 <img src="https://img.shields.io/badge/estados-12-525251?style=flat-square" alt="Estados com praça no inventário">
 <img src="https://img.shields.io/badge/cobertura-federal%20e%20SP-525251?style=flat-square" alt="Cobertura desta versão">
@@ -24,9 +24,9 @@
 
 ## Quantas praças de pedágio existem nas rodovias concedidas?
 
-**Em 19 de novembro de 2026, as rodovias concedidas cobertas por esta base têm 318 praças de pedágio com cabine: 162 nas rodovias federais e 156 nas rodovias estaduais de São Paulo, operadas por 49 concessionárias em 12 estados.** São Paulo é o estado com mais praças (173, somando federais e estaduais), e a BR-116 é a rodovia com mais praças (28). Cada número sai de cadastro oficial, da ANTT nas federais e da ARTESP nas paulistas, conferido praça a praça, sem os pórticos de Free Flow e sem os contratos que já se encerraram.
+**Em 2 de dezembro de 2026, as rodovias concedidas cobertas por esta base têm 315 praças de pedágio com cabine: 162 nas rodovias federais e 153 nas rodovias estaduais de São Paulo, operadas por 49 concessionárias em 12 estados.** São Paulo é o estado com mais praças (170, somando federais e estaduais), e a BR-116 é a rodovia com mais praças (28). Cada número sai de cadastro oficial, da ANTT nas federais e da ARTESP nas paulistas, conferido praça a praça, sem os pórticos de Free Flow e sem os contratos que já se encerraram.
 
-> **Versão 0.2.1: rodovias federais e estaduais de São Paulo.** As praças estaduais dos demais estados e as municipais entram nas próximas versões. Cada inclusão é registrada no [CHANGELOG](CHANGELOG.md).
+> **Versão 0.2.2: rodovias federais e estaduais de São Paulo.** As praças estaduais dos demais estados e as municipais entram nas próximas versões. Cada inclusão é registrada no [CHANGELOG](CHANGELOG.md).
 
 ---
 
@@ -44,10 +44,10 @@ A informação sobre essas praças existe, mas chega espalhada. A ANTT publica a
 
 | Página | O que responde |
 |---|---|
-| [Praças de pedágio por estado: quantas são e onde ficam](PRACAS-DE-PEDAGIO-POR-ESTADO.md) | As 318 praças estado a estado, separadas em federais e estaduais, com o município de cada uma |
-| [Praças de pedágio por rodovia: km, sentido e concessionária de cada uma](PRACAS-DE-PEDAGIO-POR-RODOVIA.md) | As 318 praças rodovia por rodovia, na ordem do quilômetro, com município, sentido cobrado e quem cobra |
+| [Praças de pedágio por estado: quantas são e onde ficam](PRACAS-DE-PEDAGIO-POR-ESTADO.md) | As 315 praças estado a estado, separadas em federais e estaduais, com o município de cada uma |
+| [Praças de pedágio por rodovia: km, sentido e concessionária de cada uma](PRACAS-DE-PEDAGIO-POR-RODOVIA.md) | As 315 praças rodovia por rodovia, na ordem do quilômetro, com município, sentido cobrado e quem cobra |
 | [Concessões rodoviárias com pedágio no Brasil: quem administra cada rodovia](CONCESSOES-RODOVIARIAS.md) | As 49 concessões com praça, as 7 que cobram só por pórtico, os contratos encerrados e onde está a tabela oficial de cada uma |
-| [Metodologia e fontes: como a base de praças de pedágio é feita](docs/metodologia-e-fontes.md) | O que conta como uma praça, como os cadastros da ANTT e da ARTESP viram 318 praças e o que fazemos quando duas fontes discordam |
+| [Metodologia e fontes: como a base de praças de pedágio é feita](docs/metodologia-e-fontes.md) | O que conta como uma praça, como os cadastros da ANTT e da ARTESP viram 315 praças e o que fazemos quando duas fontes discordam |
 | [Dicionário de dados](dados/README.md) | O significado de cada coluna das bases abertas em CSV |
 
 Novas páginas entram por versão, e cada uma delas é linkada aqui.
@@ -70,11 +70,11 @@ Novas páginas entram por versão, e cada uma delas é linkada aqui.
 
 ## Praças de pedágio por estado
 
-Praças com cabine nas rodovias concedidas, gerado a partir de [`dados/pracas-de-pedagio.csv`](dados/pracas-de-pedagio.csv) em **19 de novembro de 2026**.
+Praças com cabine nas rodovias concedidas, gerado a partir de [`dados/pracas-de-pedagio.csv`](dados/pracas-de-pedagio.csv) em **2 de dezembro de 2026**.
 
 | Estado | Praças | Federais | Estaduais | Rodovias | Concessões |
 |---|:---:|:---:|:---:|:---:|:---:|
-| [São Paulo](PRACAS-DE-PEDAGIO-POR-ESTADO.md#são-paulo) | 173 | 17 | 156 | 44 | 24 |
+| [São Paulo](PRACAS-DE-PEDAGIO-POR-ESTADO.md#são-paulo) | 170 | 17 | 153 | 42 | 24 |
 | [Minas Gerais](PRACAS-DE-PEDAGIO-POR-ESTADO.md#minas-gerais) | 37 | 37 | 0 | 7 | 8 |
 | [Paraná](PRACAS-DE-PEDAGIO-POR-ESTADO.md#paraná) | 31 | 31 | 0 | 10 | 8 |
 | [Goiás](PRACAS-DE-PEDAGIO-POR-ESTADO.md#goiás) | 15 | 15 | 0 | 6 | 5 |
@@ -86,7 +86,7 @@ Praças com cabine nas rodovias concedidas, gerado a partir de [`dados/pracas-de
 | [Rio Grande do Sul](PRACAS-DE-PEDAGIO-POR-ESTADO.md#rio-grande-do-sul) | 7 | 7 | 0 | 3 | 1 |
 | [Tocantins](PRACAS-DE-PEDAGIO-POR-ESTADO.md#tocantins) | 2 | 2 | 0 | 1 | 1 |
 | [Pará](PRACAS-DE-PEDAGIO-POR-ESTADO.md#pará) | 1 | 1 | 0 | 1 | 1 |
-| **Total** | **318** | **162** | **156** | **66** | **49** |
+| **Total** | **315** | **162** | **153** | **64** | **49** |
 
 Uma concessão que atravessa a divisa conta em cada estado em que tem praça, por isso a coluna de concessões não soma o total. Nesta versão, a coluna de estaduais cobre só São Paulo; nos outros estados aparecem as praças federais. Os estados que não aparecem aqui não têm praça federal no cadastro da ANTT nesta data. A lista praça a praça de cada estado está em **[Praças de pedágio por estado](PRACAS-DE-PEDAGIO-POR-ESTADO.md)**.
 
@@ -115,7 +115,7 @@ A lista completa, com cada praça na ordem do quilômetro, está em **[Praças d
 
 **O Free Flow é o pedágio sem cancela**, cobrado por pórtico, pela tag ou pela leitura da placa. Os pórticos ficam no repositório irmão, em [Rodovias com Free Flow no Brasil](https://github.com/Sem-Parar/SEM-PARAR-FREE-FLOW/blob/main/RODOVIAS-COM-FREE-FLOW.md).
 
-As duas formas convivem. 8 concessões deste inventário já cobram também por pórtico (Elovias, EPR Iguaçu, Motiva Paraná, RioSP, Way-262, Ecovias Noroeste Paulista, Motiva Sorocabana, Tamoios). Outras cobram só por pórtico, sem nenhuma praça com cabine: 5 federais (Nova 364, Nova 381, Rota Verde Goiás, Way-364, EPR Paraná) e 2 paulistas (Novo Litoral, Via SP Serra (Rodoanel Norte)).
+As duas formas convivem. 9 concessões deste inventário já cobram também por pórtico (Elovias, EPR Iguaçu, Motiva Paraná, RioSP, Way-262, Ecovias dos Imigrantes, Ecovias Noroeste Paulista, Motiva Sorocabana, Tamoios). Outras cobram só por pórtico, sem nenhuma praça com cabine: 5 federais (Nova 364, Nova 381, Rota Verde Goiás, Way-364, EPR Paraná) e 2 paulistas (Novo Litoral, Via SP Serra (Rodoanel Norte)).
 
 ---
 
@@ -132,13 +132,13 @@ Para saber quanto uma viagem inteira vai custar, com todas as praças do caminho
 <details>
 <summary><strong>Quantas praças de pedágio existem no Brasil?</strong></summary>
 
-Esta base soma **318 praças com cabine** em 19 de novembro de 2026: 162 nas rodovias federais concedidas e 156 nas estaduais de São Paulo, operadas por 49 concessionárias em 12 estados. A contagem nacional completa, com as estaduais dos demais estados e as municipais, ainda não é publicada de forma consolidada por nenhum órgão, e é o que este repositório vai fechar nas próximas versões.
+Esta base soma **315 praças com cabine** em 2 de dezembro de 2026: 162 nas rodovias federais concedidas e 153 nas estaduais de São Paulo, operadas por 49 concessionárias em 12 estados. A contagem nacional completa, com as estaduais dos demais estados e as municipais, ainda não é publicada de forma consolidada por nenhum órgão, e é o que este repositório vai fechar nas próximas versões.
 </details>
 
 <details>
 <summary><strong>Quantas praças de pedágio tem o estado de São Paulo?</strong></summary>
 
-**173 praças com cabine**: 156 nas rodovias estaduais, de 20 concessões reguladas pela ARTESP, e 17 nas federais que cortam o estado. A concessão estadual com mais praças é a Eixo SP, com 21. A lista por município está em [Praças de pedágio por estado](PRACAS-DE-PEDAGIO-POR-ESTADO.md#são-paulo).
+**170 praças com cabine**: 153 nas rodovias estaduais, de 20 concessões reguladas pela ARTESP, e 17 nas federais que cortam o estado. A concessão estadual com mais praças é a Eixo SP, com 21. A lista por município está em [Praças de pedágio por estado](PRACAS-DE-PEDAGIO-POR-ESTADO.md#são-paulo).
 </details>
 
 <details>
@@ -156,13 +156,13 @@ A **Eixo SP**, com **21 praças**, seguida de Arteris ViaPaulista, com 11.
 <details>
 <summary><strong>A praça de pedágio cobra nos dois sentidos?</strong></summary>
 
-Na maioria, sim: **285 das 318 praças cobram nos dois sentidos**. Nas federais, cobram em um sentido só, segundo o cadastro da ANTT: Guararema Sul (BR-116, Guararema/SP); Guararema Norte (BR-116, Santa Isabel/SP); Arujá Rodoanel (BR-116, Arujá/SP); São Gonçalo (BR-101, São Gonçalo/RJ); NITEROÍ-1 (BR-101, Niterói/RJ); Viúva Graça Norte (BR-116, Seropédica/RJ); Viuvinha Norte (BR-116, Seropédica/RJ). Crescente e decrescente indicam o sentido da quilometragem da rodovia. Nas estaduais de São Paulo são 26, com o sentido pelo ponto cardeal ou, no Rodoanel, pela pista, todas listadas em [Praças de pedágio por rodovia](PRACAS-DE-PEDAGIO-POR-RODOVIA.md).
+Na maioria, sim: **284 das 315 praças cobram nos dois sentidos**. Nas federais, cobram em um sentido só, segundo o cadastro da ANTT: Guararema Sul (BR-116, Guararema/SP); Guararema Norte (BR-116, Santa Isabel/SP); Arujá Rodoanel (BR-116, Arujá/SP); São Gonçalo (BR-101, São Gonçalo/RJ); NITEROÍ-1 (BR-101, Niterói/RJ); Viúva Graça Norte (BR-116, Seropédica/RJ); Viuvinha Norte (BR-116, Seropédica/RJ). Crescente e decrescente indicam o sentido da quilometragem da rodovia. Nas estaduais de São Paulo são 24, com o sentido pelo ponto cardeal ou, no Rodoanel, pela pista, todas listadas em [Praças de pedágio por rodovia](PRACAS-DE-PEDAGIO-POR-RODOVIA.md).
 </details>
 
 <details>
 <summary><strong>As praças de pedágio vão acabar com o Free Flow?</strong></summary>
 
-Não de uma vez. A conversão é feita concessão por concessão, e as concessões novas já nascem com pórtico: 7 concessões desta base cobram só por Free Flow. Em São Paulo, 9 registros de pedágio do cadastro da ARTESP já cobram por pórtico, os mais recentes em Pirangi e Monte Alto, desde 1º de novembro de 2026. Nas federais, a praça de Simão Pereira (MG), na BR-040, deu lugar ao pórtico do km 831 da Elovias em 16 de novembro de 2026 e saiu da lista. A próxima conversão anunciada é a de Colina, na SP-326, para 1º de dezembro. Até a troca acontecer, a praça segue na lista.
+Não de uma vez. A conversão é feita concessão por concessão, e as concessões novas já nascem com pórtico: 7 concessões desta base cobram só por Free Flow. Em São Paulo, 12 registros de pedágio do cadastro da ARTESP já cobram por pórtico, os mais recentes desde 1º de dezembro de 2026: Riacho Grande, na Anchieta, e Piratininga, na Imigrantes, deram lugar aos pórticos do Free Flow da serra, e Colina, na SP-326, ao pórtico da Ecovias Noroeste Paulista. Nas federais, a praça de Simão Pereira (MG), na BR-040, deu lugar ao pórtico do km 831 da Elovias em 16 de novembro de 2026. Todas saíram da lista. Anúncio de Free Flow não tira praça da base: ela só sai quando a cobrança por pórtico começa.
 </details>
 
 <details>
@@ -174,7 +174,7 @@ Pela tabela oficial, linkada em cada praça na coluna `url_tarifa_oficial` e na 
 <details>
 <summary><strong>Por que o número daqui é diferente dos cadastros oficiais?</strong></summary>
 
-Porque os cadastros medem outra coisa. O da ANTT tem **289 registros**: inclui 103 pontos de Free Flow e validadores, 11 registros de contratos encerrados, 4 praças com data de inativação, 2 estruturas listadas sob duas concessões e, em parte das praças, um registro por sentido. O da ARTESP tem **239 registros de pedágio**, com 12 de contratos encerrados, 15 pórticos e 9 praças que já viraram Free Flow. O passo a passo está em [Metodologia e fontes](docs/metodologia-e-fontes.md).
+Porque os cadastros medem outra coisa. O da ANTT tem **289 registros**: inclui 103 pontos de Free Flow e validadores, 11 registros de contratos encerrados, 4 praças com data de inativação, 2 estruturas listadas sob duas concessões e, em parte das praças, um registro por sentido. O da ARTESP tem **239 registros de pedágio**, com 12 de contratos encerrados, 15 pórticos e 12 praças que já viraram Free Flow. O passo a passo está em [Metodologia e fontes](docs/metodologia-e-fontes.md).
 </details>
 
 <details>
@@ -197,15 +197,15 @@ Todo o conteúdo deste repositório nasce de bases públicas em **CSV**, sob lic
 
 | Base | O que traz | Linhas |
 |---|---|:---:|
-| [`pracas-de-pedagio`](dados/pracas-de-pedagio.csv) | Inventário praça a praça, com rodovia, km, município, sentido cobrado, concessão, coordenadas e link da tabela oficial de tarifas | 318 |
+| [`pracas-de-pedagio`](dados/pracas-de-pedagio.csv) | Inventário praça a praça, com rodovia, km, município, sentido cobrado, concessão, coordenadas e link da tabela oficial de tarifas | 315 |
 | [`concessoes-rodoviarias`](dados/concessoes-rodoviarias.csv) | Quem administra cada rodovia: concessão, esfera, órgão regulador, rodovias, estados, número de praças e situação do Free Flow | 49 |
-| [`rodovias-pedagiadas`](dados/rodovias-pedagiadas.csv) | Uma linha por rodovia, concessão e estado, com o nome popular do trecho e os municípios com praça | 111 |
+| [`rodovias-pedagiadas`](dados/rodovias-pedagiadas.csv) | Uma linha por rodovia, concessão e estado, com o nome popular do trecho e os municípios com praça | 109 |
 
 O dicionário de dados, com o significado de cada coluna e os valores aceitos, está em **[`dados/README.md`](dados/README.md)**.
 
 **Como citar:**
 
-> Sem Parar. *Praças de pedágio do Brasil: base aberta das praças com cabine nas rodovias concedidas.* Versão 0.2.1. Consultado em [data]. Disponível em: https://github.com/Sem-Parar/SEM-PARAR-PEDAGIOS
+> Sem Parar. *Praças de pedágio do Brasil: base aberta das praças com cabine nas rodovias concedidas.* Versão 0.2.2. Consultado em [data]. Disponível em: https://github.com/Sem-Parar/SEM-PARAR-PEDAGIOS
 
 ---
 
@@ -266,7 +266,7 @@ Se preferir, a contratação também pode ser feita pelo SuperApp Sem Parar.
 
 <br>
 
-<sub>Repositório oficial mantido pelo <strong>Sem Parar</strong>. Conteúdo e dados sob <a href="LICENSE">CC BY 4.0</a>. Última revisão dos dados em 19 de novembro de 2026.</sub>
+<sub>Repositório oficial mantido pelo <strong>Sem Parar</strong>. Conteúdo e dados sob <a href="LICENSE">CC BY 4.0</a>. Última revisão dos dados em 2 de dezembro de 2026.</sub>
 
 <sub><strong>Você com mais tempo para o que importa.</strong> #TudoProSeuCarro</sub>
 
