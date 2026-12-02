@@ -1,8 +1,8 @@
 # Praças de pedágio por rodovia: km, sentido e concessionária de cada uma
 
-**As 318 praças de pedágio com cabine desta base estão em 66 rodovias, e a BR-116 lidera com 28.** Abaixo, cada rodovia com as praças na ordem do quilômetro, o município, o sentido cobrado e a concessionária responsável, mais o link da tabela oficial de tarifas. As federais vêm primeiro, pela sigla BR, e as estaduais de São Paulo depois, pela sigla SP.
+**As 315 praças de pedágio com cabine desta base estão em 64 rodovias, e a BR-116 lidera com 28.** Abaixo, cada rodovia com as praças na ordem do quilômetro, o município, o sentido cobrado e a concessionária responsável, mais o link da tabela oficial de tarifas. As federais vêm primeiro, pela sigla BR, e as estaduais de São Paulo depois, pela sigla SP.
 
-> Publicado em 19 de novembro de 2026. Gerado a partir de [`dados/pracas-de-pedagio.csv`](dados/pracas-de-pedagio.csv), com o cadastro da ANTT de 3 de novembro de 2026 e o cadastro de ativos da ARTESP de 30 de maio de 2025, conferido contra as passagens de 2026.
+> Publicado em 2 de dezembro de 2026. Gerado a partir de [`dados/pracas-de-pedagio.csv`](dados/pracas-de-pedagio.csv), com o cadastro da ANTT de 3 de novembro de 2026 e o cadastro de ativos da ARTESP de 30 de maio de 2025, conferido contra as passagens de 2026.
 > Parte do repositório [Praças de pedágio do Brasil, pelo Sem Parar](README.md). Esta versão cobre as concessões federais e as estaduais de São Paulo; as estaduais dos demais estados e as municipais entram nas próximas.
 
 Onde a rodovia também tem Free Flow, os pórticos ficam no repositório irmão, em [Rodovias com Free Flow no Brasil](https://github.com/Sem-Parar/SEM-PARAR-FREE-FLOW/blob/main/RODOVIAS-COM-FREE-FLOW.md). Para saber quanto custa uma viagem inteira, use o [Trace Sua Rota](https://www.semparar.com.br/trace-sua-rota?utm_source=github&utm_medium=rodovias&utm_campaign=sem-parar-pedagios).
@@ -47,9 +47,8 @@ Onde a rodovia também tem Free Flow, os pórticos ficam no repositório irmão,
 | [SP-101](#sp-101) |  | 2 | SP |
 | [SP-127](#sp-127) |  | 5 | SP |
 | [SP-147](#sp-147) |  | 3 | SP |
-| [SP-150](#sp-150) | Anchieta | 1 | SP |
 | [PR-151](#pr-151) |  | 3 | PR |
-| [SP-160](#sp-160) | Imigrantes | 4 | SP |
+| [SP-160](#sp-160) | Imigrantes | 3 | SP |
 | [SP-191](#sp-191) |  | 2 | SP |
 | [SP-215](#sp-215) |  | 2 | SP |
 | [SP-225](#sp-225) |  | 5 | SP |
@@ -68,7 +67,6 @@ Onde a rodovia também tem Free Flow, os pórticos ficam no repositório irmão,
 | [SP-318](#sp-318) |  | 1 | SP |
 | [SP-322](#sp-322) |  | 2 | SP |
 | [PR-323](#pr-323) |  | 1 | PR |
-| [SP-326](#sp-326) |  | 1 | SP |
 | [SP-327](#sp-327) |  | 1 | SP |
 | [SP-330](#sp-330) | Anhanguera | 10 | SP |
 | [SP-332](#sp-332) |  | 3 | SP |
@@ -572,7 +570,7 @@ Tabela oficial de tarifas: [ARTESP](https://www.artesp.sp.gov.br/artesp/setor-re
 
 Tabela oficial de tarifas: [ARTESP](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios).
 
-**Free Flow nas concessões desta rodovia:** Ecovias dos Imigrantes, adiado. Os pórticos estão em [Rodovias com Free Flow no Brasil](https://github.com/Sem-Parar/SEM-PARAR-FREE-FLOW/blob/main/RODOVIAS-COM-FREE-FLOW.md).
+**Free Flow nas concessões desta rodovia:** Ecovias dos Imigrantes, sim. Os pórticos estão em [Rodovias com Free Flow no Brasil](https://github.com/Sem-Parar/SEM-PARAR-FREE-FLOW/blob/main/RODOVIAS-COM-FREE-FLOW.md).
 
 **Socorro nesta rodovia:** Ecovias dos Imigrantes, 0800 019 7878. Todos os números estão em [Telefones de socorro e guincho nas rodovias](https://github.com/Sem-Parar/SEM-PARAR-GUINCHO/blob/main/TELEFONES-DE-SOCORRO-NAS-RODOVIAS.md).
 
@@ -725,22 +723,6 @@ Tabela oficial de tarifas: [ARTESP](https://www.artesp.sp.gov.br/artesp/setor-re
 
 ---
 
-## SP-150
-
-**1 praça** em SP: Ecovias dos Imigrantes, 1 praça (Anchieta).
-
-| Praça (cadastro oficial) | UF | Município | km | Sentido cobrado | Concessão |
-|---|:---:|---|:---:|---|---|
-| Riacho Grande | SP | São Bernardo do Campo | 31,106 | só sul | Ecovias dos Imigrantes |
-
-Tabela oficial de tarifas: [ARTESP](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios).
-
-**Free Flow nas concessões desta rodovia:** Ecovias dos Imigrantes, adiado. Os pórticos estão em [Rodovias com Free Flow no Brasil](https://github.com/Sem-Parar/SEM-PARAR-FREE-FLOW/blob/main/RODOVIAS-COM-FREE-FLOW.md).
-
-**Socorro nesta rodovia:** Ecovias dos Imigrantes, 0800 019 7878. Todos os números estão em [Telefones de socorro e guincho nas rodovias](https://github.com/Sem-Parar/SEM-PARAR-GUINCHO/blob/main/TELEFONES-DE-SOCORRO-NAS-RODOVIAS.md).
-
----
-
 ## PR-151
 
 **3 praças** em PR: EPR Litoral Pioneiro, 3 praças.
@@ -761,18 +743,17 @@ Tabela oficial de tarifas: [EPR Litoral Pioneiro](https://www.gov.br/antt/pt-br/
 
 ## SP-160
 
-**4 praças** em SP: Ecovias dos Imigrantes, 4 praças (Imigrantes).
+**3 praças** em SP: Ecovias dos Imigrantes, 3 praças (Imigrantes).
 
 | Praça (cadastro oficial) | UF | Município | km | Sentido cobrado | Concessão |
 |---|:---:|---|:---:|---|---|
 | Diadema (bloqueio) | SP | Diadema | 15,917 | só sul | Ecovias dos Imigrantes |
 | Eldorado (bloqueio) | SP | Diadema | 20,1 | só sul | Ecovias dos Imigrantes |
 | Batistini (bloqueio) | SP | São Bernardo do Campo | 24,255 | só sul | Ecovias dos Imigrantes |
-| Piratininga | SP | São Bernardo do Campo | 32,381 | só sul | Ecovias dos Imigrantes |
 
 Tabela oficial de tarifas: [ARTESP](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios).
 
-**Free Flow nas concessões desta rodovia:** Ecovias dos Imigrantes, adiado. Os pórticos estão em [Rodovias com Free Flow no Brasil](https://github.com/Sem-Parar/SEM-PARAR-FREE-FLOW/blob/main/RODOVIAS-COM-FREE-FLOW.md).
+**Free Flow nas concessões desta rodovia:** Ecovias dos Imigrantes, sim. Os pórticos estão em [Rodovias com Free Flow no Brasil](https://github.com/Sem-Parar/SEM-PARAR-FREE-FLOW/blob/main/RODOVIAS-COM-FREE-FLOW.md).
 
 **Socorro nesta rodovia:** Ecovias dos Imigrantes, 0800 019 7878. Todos os números estão em [Telefones de socorro e guincho nas rodovias](https://github.com/Sem-Parar/SEM-PARAR-GUINCHO/blob/main/TELEFONES-DE-SOCORRO-NAS-RODOVIAS.md).
 
@@ -1095,22 +1076,6 @@ Tabela oficial de tarifas: [Motiva Paraná](https://www.gov.br/antt/pt-br/assunt
 
 ---
 
-## SP-326
-
-**1 praça** em SP: Ecovias Noroeste Paulista, 1 praça.
-
-| Praça (cadastro oficial) | UF | Município | km | Sentido cobrado | Concessão |
-|---|:---:|---|:---:|---|---|
-| Colina | SP | Colina | 407,479 | ambos | Ecovias Noroeste Paulista |
-
-Tabela oficial de tarifas: [ARTESP](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios).
-
-**Free Flow nas concessões desta rodovia:** Ecovias Noroeste Paulista, sim. Os pórticos estão em [Rodovias com Free Flow no Brasil](https://github.com/Sem-Parar/SEM-PARAR-FREE-FLOW/blob/main/RODOVIAS-COM-FREE-FLOW.md).
-
-**Socorro nesta rodovia:** Ecovias Noroeste Paulista, 0800 326 3664. Todos os números estão em [Telefones de socorro e guincho nas rodovias](https://github.com/Sem-Parar/SEM-PARAR-GUINCHO/blob/main/TELEFONES-DE-SOCORRO-NAS-RODOVIAS.md).
-
----
-
 ## SP-327
 
 **1 praça** em SP: CART, 1 praça.
@@ -1359,7 +1324,7 @@ Se preferir, a contratação também pode ser feita pelo SuperApp Sem Parar.
 
 <br>
 
-<sub>Repositório oficial mantido pelo <strong>Sem Parar</strong>. Conteúdo e dados sob <a href="LICENSE">CC BY 4.0</a>. Última revisão dos dados em 19 de novembro de 2026.</sub>
+<sub>Repositório oficial mantido pelo <strong>Sem Parar</strong>. Conteúdo e dados sob <a href="LICENSE">CC BY 4.0</a>. Última revisão dos dados em 2 de dezembro de 2026.</sub>
 
 <sub><strong>Você com mais tempo para o que importa.</strong> #TudoProSeuCarro</sub>
 

@@ -1,8 +1,8 @@
 # Praças de pedágio por estado: quantas são e onde ficam
 
-**São Paulo é o estado com mais praças de pedágio com cabine nesta base, 173, somando as 17 das rodovias federais e as 156 das estaduais.** Abaixo, cada um dos 12 estados com o total, a divisão entre federais e estaduais e as praças município a município, com rodovia, km e concessionária.
+**São Paulo é o estado com mais praças de pedágio com cabine nesta base, 170, somando as 17 das rodovias federais e as 153 das estaduais.** Abaixo, cada um dos 12 estados com o total, a divisão entre federais e estaduais e as praças município a município, com rodovia, km e concessionária.
 
-> Publicado em 19 de novembro de 2026. Gerado a partir de [`dados/pracas-de-pedagio.csv`](dados/pracas-de-pedagio.csv), com o cadastro da ANTT de 3 de novembro de 2026 e o cadastro de ativos da ARTESP de 30 de maio de 2025.
+> Publicado em 2 de dezembro de 2026. Gerado a partir de [`dados/pracas-de-pedagio.csv`](dados/pracas-de-pedagio.csv), com o cadastro da ANTT de 3 de novembro de 2026 e o cadastro de ativos da ARTESP de 30 de maio de 2025.
 > Parte do repositório [Praças de pedágio do Brasil, pelo Sem Parar](README.md). Esta versão cobre as rodovias federais em todos os estados e as estaduais de São Paulo; as estaduais dos demais estados e as municipais entram nas próximas.
 
 O município é o do cadastro oficial, que nem sempre coincide com o nome da praça. Para ver as praças na ordem da estrada, use [Praças de pedágio por rodovia](PRACAS-DE-PEDAGIO-POR-RODOVIA.md). Para o custo de uma viagem inteira, o [Trace Sua Rota](https://www.semparar.com.br/trace-sua-rota?utm_source=github&utm_medium=estados&utm_campaign=sem-parar-pedagios) soma as praças do caminho.
@@ -13,7 +13,7 @@ O município é o do cadastro oficial, que nem sempre coincide com o nome da pra
 
 | Estado | Praças | Federais | Estaduais | Municípios | Concessões |
 |---|:---:|:---:|:---:|:---:|:---:|
-| [São Paulo](#são-paulo) | 173 | 17 | 156 | 135 | 24 |
+| [São Paulo](#são-paulo) | 170 | 17 | 153 | 134 | 24 |
 | [Minas Gerais](#minas-gerais) | 37 | 37 | 0 | 36 | 8 |
 | [Paraná](#paraná) | 31 | 31 | 0 | 27 | 8 |
 | [Goiás](#goiás) | 15 | 15 | 0 | 15 | 5 |
@@ -25,13 +25,13 @@ O município é o do cadastro oficial, que nem sempre coincide com o nome da pra
 | [Rio Grande do Sul](#rio-grande-do-sul) | 7 | 7 | 0 | 7 | 1 |
 | [Tocantins](#tocantins) | 2 | 2 | 0 | 2 | 1 |
 | [Pará](#pará) | 1 | 1 | 0 | 1 | 1 |
-| **Total** | **318** | **162** | **156** | | **49** |
+| **Total** | **315** | **162** | **153** | | **49** |
 
 ---
 
 ## São Paulo
 
-**173 praças com cabine em 135 municípios, 17 federais e 156 estaduais, de 24 concessões: Arteris Intervias, Arteris ViaPaulista, AutoBAn, Autopista Régis Bittencourt, CART, Ecovias dos Imigrantes, Ecovias Leste Paulista, Ecovias Noroeste Paulista, Ecovias Raposo Castello, Eixo SP, Entrevias, Motiva Minas SP, Motiva Sorocabana, RioSP, RodoAnel Oeste, Rodovias do Tietê, Rota das Bandeiras, Rota Mogiana, SPMar, SPVias, Tamoios, Transbrasiliana, Via Colinas, ViaRondon.** São Bernardo do Campo e São Paulo são os municípios com mais praças, 5 cada.
+**170 praças com cabine em 134 municípios, 17 federais e 153 estaduais, de 24 concessões: Arteris Intervias, Arteris ViaPaulista, AutoBAn, Autopista Régis Bittencourt, CART, Ecovias dos Imigrantes, Ecovias Leste Paulista, Ecovias Noroeste Paulista, Ecovias Raposo Castello, Eixo SP, Entrevias, Motiva Minas SP, Motiva Sorocabana, RioSP, RodoAnel Oeste, Rodovias do Tietê, Rota das Bandeiras, Rota Mogiana, SPMar, SPVias, Tamoios, Transbrasiliana, Via Colinas, ViaRondon.** São Paulo é o município com mais praças, 5.
 
 | Município | Praça | Rodovia | km | Esfera | Concessão |
 |---|---|---|:---:|---|---|
@@ -70,7 +70,6 @@ O município é o do cadastro oficial, que nem sempre coincide com o nome da pra
 | Casa Branca | Mococa | SP-340 | 254,69 | estadual | Rota Mogiana |
 | Castilho | Castilho | SP-300 | 655,485 | estadual | ViaRondon |
 | Catiguá | Catiguá | SP-310 | 398,5 | estadual | Ecovias Noroeste Paulista |
-| Colina | Colina | SP-326 | 407,479 | estadual | Ecovias Noroeste Paulista |
 | Conchas | Conchas | SP-300 | 192,1 | estadual | Rodovias do Tietê |
 | Cordeirópolis | Limeira (Anhanguera) | SP-330 | 152,46 | estadual | AutoBAn |
 | Coronel Macedo | Coronel Macedo | SP-255 | 331,5 | estadual | Arteris ViaPaulista |
@@ -180,9 +179,7 @@ O município é o do cadastro oficial, que nem sempre coincide com o nome da pra
 | Santos | Santos | SP-055 | 250,464 | estadual | Ecovias dos Imigrantes |
 | São Bernardo do Campo | Imigrantes | SP-021 | 70 | estadual | SPMar |
 | São Bernardo do Campo | Anchieta | SP-021 | 75 | estadual | SPMar |
-| São Bernardo do Campo | Riacho Grande | SP-150 | 31,106 | estadual | Ecovias dos Imigrantes |
 | São Bernardo do Campo | Batistini (bloqueio) | SP-160 | 24,255 | estadual | Ecovias dos Imigrantes |
-| São Bernardo do Campo | Piratininga | SP-160 | 32,381 | estadual | Ecovias dos Imigrantes |
 | São Carlos | Itirapina | SP-310 | 217 | estadual | Eixo SP |
 | São Carlos | São Carlos | SP-318 | 254,374 | estadual | Arteris ViaPaulista |
 | São João da Boa Vista | Aguaí | SP-344 | 219 | estadual | Rota Mogiana |
@@ -460,7 +457,7 @@ O município é o do cadastro oficial, que nem sempre coincide com o nome da pra
 <details>
 <summary><strong>Qual município tem mais praças de pedágio?</strong></summary>
 
-Nesta base, São Paulo (SP), com 5, São Bernardo do Campo (SP), com 5, Jacarezinho (PR), com 3, Osasco (SP), com 3, Itaquaquecetuba (SP), com 3 e Itatiba (SP), com 3. A contagem segue o município do cadastro oficial de cada praça.
+Nesta base, São Paulo (SP), com 5, Jacarezinho (PR), com 3, Osasco (SP), com 3, São Bernardo do Campo (SP), com 3, Itaquaquecetuba (SP), com 3 e Itatiba (SP), com 3. A contagem segue o município do cadastro oficial de cada praça.
 </details>
 
 <details>
@@ -497,7 +494,7 @@ Se preferir, a contratação também pode ser feita pelo SuperApp Sem Parar.
 
 <br>
 
-<sub>Repositório oficial mantido pelo <strong>Sem Parar</strong>. Conteúdo e dados sob <a href="LICENSE">CC BY 4.0</a>. Última revisão dos dados em 19 de novembro de 2026.</sub>
+<sub>Repositório oficial mantido pelo <strong>Sem Parar</strong>. Conteúdo e dados sob <a href="LICENSE">CC BY 4.0</a>. Última revisão dos dados em 2 de dezembro de 2026.</sub>
 
 <sub><strong>Você com mais tempo para o que importa.</strong> #TudoProSeuCarro</sub>
 
