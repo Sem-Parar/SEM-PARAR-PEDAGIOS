@@ -10,6 +10,23 @@ Todas as mudanças relevantes deste repositório são registradas aqui. O format
 
 ---
 
+## [0.2.2], 2026-12-02
+
+Três praças paulistas saem da base porque viraram pórtico de Free Flow em 1º de dezembro de 2026: Riacho Grande, na Anchieta, e Piratininga, na Imigrantes, com o início do Free Flow do Sistema Anchieta-Imigrantes, e Colina, na SP-326. O total vai de 318 para **315 praças**, com 162 federais e **153 estaduais** de São Paulo, em **64 rodovias** e **49 concessões**.
+
+### Alterado
+
+- **[`dados/pracas-de-pedagio.csv`](dados/pracas-de-pedagio.csv)** fica com 315 linhas. Os identificadores S041, S045 e S119 ficam reservados; nenhuma outra praça muda de identificador.
+- **A Ecovias dos Imigrantes** passa a constar com Free Flow `sim` em [`dados/concessoes-rodoviarias.csv`](dados/concessoes-rodoviarias.csv), com 5 praças com cabine. A **Ecovias Noroeste Paulista** fica com 3, todas na SP-310. [`dados/rodovias-pedagiadas.csv`](dados/rodovias-pedagiadas.csv) perde as linhas da SP-150 e da SP-326 e vai a 109 linhas.
+- **[Metodologia e fontes](docs/metodologia-e-fontes.md)** registra as três saídas e passa a reservar o identificador também nas praças paulistas que viram pórtico.
+- **[Concessões rodoviárias](CONCESSOES-RODOVIARIAS.md)**, a pergunta sobre o fim das praças no **README** e a página por rodovia atualizados com as conversões. Sai a pergunta sobre quem administra a Anchieta, que não tem mais praça com cabine.
+
+### Notas de dado
+
+- As outras cinco praças da Ecovias dos Imigrantes, na SP-055 e nos bloqueios da Imigrantes, seguem cobrando.
+
+---
+
 ## [0.2.1], 2026-11-19
 
 A praça de Simão Pereira (MG), na BR-040, sai da base: desde 16 de novembro de 2026, a Elovias cobra no pórtico de Free Flow do km 831 no lugar dela. O total vai de 319 para **318 praças**, com **162 federais** e 156 estaduais de São Paulo, em **66 rodovias** e **49 concessões**.
