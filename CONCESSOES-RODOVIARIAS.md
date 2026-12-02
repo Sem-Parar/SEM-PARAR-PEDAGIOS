@@ -2,7 +2,7 @@
 
 **49 concessões cobram pedágio em praça com cabine nesta base: 29 federais e 20 estaduais de São Paulo. Outras 7 cobram só por pórtico de Free Flow.** As tabelas mostram quem administra cada rodovia, em que estados, quantas praças opera, se já cobra também por pórtico e onde está a tabela oficial de tarifas.
 
-> Publicado em 19 de novembro de 2026. Gerado a partir de [`dados/concessoes-rodoviarias.csv`](dados/concessoes-rodoviarias.csv), com a Lista de Concessões da ANTT e a relação de concessionárias da ARTESP conferidas nesta data.
+> Publicado em 2 de dezembro de 2026. Gerado a partir de [`dados/concessoes-rodoviarias.csv`](dados/concessoes-rodoviarias.csv), com a Lista de Concessões da ANTT e a relação de concessionárias da ARTESP conferidas nesta data.
 > Parte do repositório [Praças de pedágio do Brasil, pelo Sem Parar](README.md). Esta versão cobre as concessões federais e as estaduais de São Paulo; as estaduais dos demais estados e as municipais entram nas próximas.
 > O telefone de socorro de cada concessão está em [Telefones de socorro e guincho nas rodovias](https://github.com/Sem-Parar/SEM-PARAR-GUINCHO/blob/main/TELEFONES-DE-SOCORRO-NAS-RODOVIAS.md), no repositório irmão do Sem Parar.
 
@@ -66,9 +66,9 @@
 | **Arteris ViaPaulista** | SP-255, SP-318, SP-330, SP-334 | 11 | não | [tabela oficial](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios) |
 | **AutoBAn** | SP-330, SP-348 | 9 | não | [tabela oficial](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios) |
 | **CART** | SP-225, SP-270, SP-327 | 9 | não | [tabela oficial](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios) |
-| **Ecovias dos Imigrantes** | SP-055, SP-150, SP-160 | 7 | adiado | [tabela oficial](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios) |
+| **Ecovias dos Imigrantes** | SP-055, SP-160 | 5 | sim, também cobra por pórtico | [tabela oficial](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios) |
 | **Ecovias Leste Paulista** | SP-070 | 4 | não | [tabela oficial](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios) |
-| **Ecovias Noroeste Paulista** | SP-310, SP-326 | 4 | sim, também cobra por pórtico | [tabela oficial](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios) |
+| **Ecovias Noroeste Paulista** | SP-310 | 3 | sim, também cobra por pórtico | [tabela oficial](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios) |
 | **Ecovias Raposo Castello** | SP-280 | 3 | previsto | [tabela oficial](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios) |
 | **Eixo SP** | SP-225, SP-284, SP-293, SP-294, SP-304, SP-308, SP-310, SP-425 | 21 | não | [tabela oficial](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios) |
 | **Entrevias** | SP-322, SP-330, SP-333 | 8 | não | [tabela oficial](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios) |
@@ -82,7 +82,7 @@
 | **Tamoios** | SP-099 | 2 | sim, também cobra por pórtico | [tabela oficial](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios) |
 | **Via Colinas** | SP-075, SP-127, SP-280, SP-300 | 8 | não | [tabela oficial](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios) |
 | **ViaRondon** | SP-300 | 8 | não | [tabela oficial](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios) |
-| **Total estadual** | | **156** | | |
+| **Total estadual** | | **153** | | |
 
 A ARTESP publica as tarifas de todas as concessões paulistas numa página só, e a página de cada concessão na ARTESP, em `url_concessao` de [`dados/concessoes-rodoviarias.csv`](dados/concessoes-rodoviarias.csv), traz o contrato e o link do site da concessionária.
 
@@ -123,8 +123,9 @@ No cadastro de ativos da ARTESP acontece o mesmo com dois contratos paulistas:
 - **Viúva Graça, em Seropédica (RJ):** o cadastro registra as duas estruturas tanto sob a **RioSP** quanto sob a **Ecovias Rio Minas**, com as mesmas coordenadas. Contamos cada uma uma vez, sob a RioSP, que segue operando a praça por autorização da ANTT até nova licitação.
 - **Simão Pereira (MG), na BR-040:** desde 16 de novembro de 2026, a Elovias cobra no pórtico de Free Flow do km 831, autorizado pela ANTT em 4 de novembro, no lugar da praça do km 819,379. A praça saiu da lista, e o pórtico está no [repositório irmão](https://github.com/Sem-Parar/SEM-PARAR-FREE-FLOW/blob/main/RODOVIAS-COM-FREE-FLOW.md).
 - **Renovias e Rota Mogiana, em São Paulo:** em 1º de novembro de 2026, a **Rota Mogiana** assumiu os 346 km operados pela Renovias, com as nove praças da SP-340, SP-342, SP-344 e SP-350, que entram nesta base sob o nome novo. A cobrança eletrônica do Siga Fácil vai ser implantada de forma gradual.
-- **Colina (SP), na SP-326:** a Ecovias Noroeste Paulista anunciou o pórtico de Free Flow para 1º de dezembro de 2026, no lugar da praça. A praça segue na lista até a troca acontecer.
-- **Praças paulistas que já viraram pórtico** e por isso saíram da contagem: Caraguatatuba (Tamoios): contorno sul da tamoios, cobrado por pórtico; Pirangi (Ecovias Noroeste Paulista): pórtico desde 01/11/2026; Monte Alto (Ecovias Noroeste Paulista): pórtico desde 01/11/2026; Dobrada (Ecovias Noroeste Paulista): pórtico em operação; Taiúva (Ecovias Noroeste Paulista): pórtico desde 01/12/2025; São Roque (Motiva Sorocabana): pórtico desde 01/10/2025; Alumínio (Motiva Sorocabana): pórtico desde 01/10/2025; Araçoiaba Oeste (Motiva Sorocabana): pórtico desde 01/10/2025; Araçoiaba Leste (Motiva Sorocabana): pórtico desde 01/10/2025.
+- **Sistema Anchieta-Imigrantes (SP):** desde 1º de dezembro de 2026, a Ecovias dos Imigrantes cobra a serra nos pórticos de Free Flow, no km 29 e no km 37,3 da Imigrantes e no km 33 da Anchieta. As praças de Piratininga e Riacho Grande deixaram de cobrar e saíram da lista. As outras cinco praças da concessão seguem cobrando.
+- **Colina (SP), na SP-326:** desde 1º de dezembro de 2026, a Ecovias Noroeste Paulista cobra no pórtico do km 407,479, no lugar da praça, que saiu da lista.
+- **Praças paulistas que já viraram pórtico** e por isso saíram da contagem: Caraguatatuba (Tamoios): contorno sul da tamoios, cobrado por pórtico; Pirangi (Ecovias Noroeste Paulista): pórtico desde 01/11/2026; Monte Alto (Ecovias Noroeste Paulista): pórtico desde 01/11/2026; Dobrada (Ecovias Noroeste Paulista): pórtico em operação; Taiúva (Ecovias Noroeste Paulista): pórtico desde 01/12/2025; São Roque (Motiva Sorocabana): pórtico desde 01/10/2025; Alumínio (Motiva Sorocabana): pórtico desde 01/10/2025; Araçoiaba Oeste (Motiva Sorocabana): pórtico desde 01/10/2025; Araçoiaba Leste (Motiva Sorocabana): pórtico desde 01/10/2025; Riacho Grande (Ecovias dos Imigrantes): pórtico do km 33 da anchieta desde 01/12/2026; Piratininga (Ecovias dos Imigrantes): pórticos do km 29 e do km 37,3 da imigrantes desde 01/12/2026; Colina (Ecovias Noroeste Paulista): pórtico desde 01/12/2026.
 
 ---
 
@@ -187,13 +188,7 @@ A **AutoBAn**, concessão estadual regulada pela ARTESP. A Bandeirantes (SP-348)
 <details>
 <summary><strong>Quem administra a Imigrantes?</strong></summary>
 
-A **Ecovias dos Imigrantes**, concessão estadual regulada pela ARTESP. A Imigrantes (SP-160) tem 4 praças com cabine nesta base. A tabela oficial de tarifas está [na página de pedágios e tarifas da ARTESP](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios).
-</details>
-
-<details>
-<summary><strong>Quem administra a Anchieta?</strong></summary>
-
-A **Ecovias dos Imigrantes**, concessão estadual regulada pela ARTESP. A Anchieta (SP-150) tem 1 praça com cabine nesta base. A tabela oficial de tarifas está [na página de pedágios e tarifas da ARTESP](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios).
+A **Ecovias dos Imigrantes**, concessão estadual regulada pela ARTESP. A Imigrantes (SP-160) tem 3 praças com cabine nesta base. A tabela oficial de tarifas está [na página de pedágios e tarifas da ARTESP](https://www.artesp.sp.gov.br/artesp/setor-regulado/rodovia/pedagios).
 </details>
 
 <details>
@@ -236,7 +231,7 @@ Se preferir, a contratação também pode ser feita pelo SuperApp Sem Parar.
 
 <br>
 
-<sub>Repositório oficial mantido pelo <strong>Sem Parar</strong>. Conteúdo e dados sob <a href="LICENSE">CC BY 4.0</a>. Última revisão dos dados em 19 de novembro de 2026.</sub>
+<sub>Repositório oficial mantido pelo <strong>Sem Parar</strong>. Conteúdo e dados sob <a href="LICENSE">CC BY 4.0</a>. Última revisão dos dados em 2 de dezembro de 2026.</sub>
 
 <sub><strong>Você com mais tempo para o que importa.</strong> #TudoProSeuCarro</sub>
 
